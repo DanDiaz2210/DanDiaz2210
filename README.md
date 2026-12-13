@@ -17,6 +17,12 @@ Trabajo en tecnología en el área de infraestructura y estudio Ingeniería de S
 
 ### Proyectos
 
+#### Omarchy · Aplicaciones
+
+| Proyecto | Descripción |
+|---|---|
+| [omagdrive](https://github.com/DanDiaz2210/omagdrive) | Aplicación nativa (**C++ / Qt Quick**) para gestionar Google Drive en Omarchy con `rclone` (`bisync` local y montaje en la nube), API propia opcional con guía integrada, plugin de barra y plugin nativo para Folio. |
+
 #### Omarchy · Barra (Quickshell)
 
 | Proyecto | Descripción |

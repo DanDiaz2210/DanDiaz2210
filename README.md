@@ -1,16 +1,29 @@
-## Hi there 👋
+# Jefersson Diaz
 
-<!--
-**DanDiaz2210/DanDiaz2210** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Infraestructura TI · Estudiante de Ingeniería de Sistemas · Sopó, Cundinamarca, Colombia
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Sobre mí
+
+Trabajo en tecnología en el área de infraestructura y estudio Ingeniería de Sistemas. Soy de perfil tranquilo, fan del minimalismo y de aprender cacharreando desde casa: me gusta probar herramientas nuevas, ajustar mi entorno Linux hasta que quede limpio y funcional, y construir automatizaciones pequeñas que resuelvan cosas reales del día a día.
+
+### En qué suelo cacharrear
+
+- **Infraestructura y Linux:** sistemas, personalización de escritorio con **Omarchy**, Hyprland y módulos en Quickshell/QML.
+- **Productividad y automatización:** **Obsidian** y flujos propios para capturar notas rápidamente (como integraciones con bots de Telegram).
+- **Minimalismo funcional:** interfaces simples, ordenadas y sin ruido visual.
+- **Fuera de la terminal:** juegos de estrategia como *League of Legends: Wild Rift*.
+
+### Proyectos
+
+#### Omarchy · Barra (Quickshell)
+
+| Proyecto | Descripción |
+|---|---|
+| [omarchy-bar-music](https://github.com/DanDiaz2210/omarchy-bar-music) | Módulo QML de reproductor MPRIS con título desplazable compacto, visualizador de 20 barras a color (`cava`) y controles de volumen sincronizados con PipeWire. |
+| [omarchy-bar-pomodoro](https://github.com/DanDiaz2210/omarchy-bar-pomodoro) | Temporizador Pomodoro minimalista y personalizable con popup de configuración, presets, notificaciones (`notify-send`) y guardado persistente. |
+
+---
+
+*Construyendo y aprendiendo paso a paso.*
